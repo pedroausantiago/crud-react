@@ -1,0 +1,112 @@
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+    color: #1e3a5f;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.formulario input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.container button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1e3a5f;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    opacity: 0.85;
+}
+
+.container h2 {
+    color: #1e3a5f;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.lista {
+    list-style: none;
+    padding: 0;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f0f2f5;
+    border-radius: 5px;
+}
+
+.item span {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.container .atualizar {
+    background-color: #1e3a5f;
+}
+
+.container .remover {
+    background-color: #b94040;
+}
+
+.vazio {
+    color: #777;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .formulario {
+        flex-direction: column;
+    }
+
+    .item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

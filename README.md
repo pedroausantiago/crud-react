@@ -4,6 +4,10 @@ Sistema de controle de itens desenvolvido como atividade
 da disciplina de Desenvolvimento Front-End do curso de
 Ciência da Computação do IFMG.
 
+## Acesso ao projeto
+
+[Aplicação online](https://crud-react-alpha-six.vercel.app/)
+
 ## Funcionalidades
 
 - Adicionar novos itens.
